@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+sim/results/
+sim/matches_out/
+results/
+data/world_000/
+data/matches/
+*.zip
+.DS_Store
+Thumbs.db
